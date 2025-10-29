@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thirumoolar Yogasana Centre</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Media/logo-banner.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Progress Scroll Indicator -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- <i class="fas fa-spa"></i> -->
+                 <img src="Media/logo-banner.png" alt="logo" width="300">
+                <!-- Thirumoolar Yogasana Centre -->
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#blog">Blogs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Navigation Toggle -->
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav" id="mobile-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#blog">Blogs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Overlay -->
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero">
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-content">
+                        <h1 class="animate-fadeInDown">Find Your Inner Peace</h1>
+                        <p class="animate-fadeInUp">Join our yoga classes to rejuvenate your mind, body, and soul</p>
+                        <a href="#contact" class="btn">Join Now</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-content">
+                        <h1 class="animate-fadeInDown">Transform Your Life</h1>
+                        <p class="animate-fadeInUp">Experience the benefits of regular yoga practice</p>
+                        <a href="#services" class="btn">Our Classes</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-content">
+                        <h1 class="animate-fadeInDown">Expert Guidance</h1>
+                        <p class="animate-fadeInUp">Learn from certified yoga instructors with years of experience</p>
+                        <a href="#team" class="btn">Meet Our Team</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <div class="carousel-control prev">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                <div class="carousel-control next">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+            <div class="carousel-indicators">
+                <div class="carousel-indicator active"></div>
+                <div class="carousel-indicator"></div>
+                <div class="carousel-indicator"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Yoga Section -->
+    <section class="why-yoga" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Practice Yoga?</h2>
+                <p>Discover the transformative benefits of yoga for your mind and body</p>
+            </div>
+            <div class="why-yoga-content">
+                
+                
+                <div class="features">
+                    <div class="feature animate-fadeInLeft">
+                        <div class="feature-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Improves Health</h3>
+                        <p>Yoga enhances flexibility, strength, and balance while reducing stress and improving
+                            cardiovascular health.</p>
+                    </div>
+                    <div class="feature animate-fadeInUp">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Mental Clarity</h3>
+                        <p>Regular practice helps calm the mind, improve focus, and promote mental well-being and
+                            emotional balance.</p>
+                    </div>
+                    <div class="feature animate-fadeInRight">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Community</h3>
+                        <p>Join a supportive community of like-minded individuals on their wellness journey.</p>
+                    </div>
+
+                    <div class="feature animate-fadeInLeft">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Stress Relief</h3>
+                        <p>Yoga techniques help reduce cortisol levels and promote relaxation, combating daily stress
+                            effectively.</p>
+                    </div>
+                    <div class="feature animate-fadeInUp">
+                        <div class="feature-icon">
+                            <i class="fas fa-bed"></i>
+                        </div>
+                        <h3>Better Sleep</h3>
+                        <p>Regular practice can improve sleep quality and help with insomnia through relaxation
+                            techniques.</p>
+                    </div>
+                    <div class="feature animate-fadeInRight">
+                        <div class="feature-icon">
+                            <i class="fas fa-weight"></i>
+                        </div>
+                        <h3>Weight Management</h3>
+                        <p>Yoga supports healthy metabolism and mindful eating habits, aiding in weight control.</p>
+                    </div>
+                    
+                </div>
+
+                <!-- <div class="why-yoga-image">
+                    <div class="center-image">
+                        <img src="Media/logo.png"
+                            alt="Yoga Pose">
+                    </div>
+                </div> -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Yoga Services</h2>
+                <p>Explore our diverse range of yoga classes and find what suits you best</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-fadeInUp">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Hatha Yoga">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Hatha Yoga</h3>
+                        <p class="service-description">A gentle introduction to the most basic yoga postures. Perfect
+                            for beginners.</p>
+                        <div class="service-benefits">
+                            <span class="service-benefit">Relaxation</span>
+                            <span class="service-benefit">Flexibility</span>
+                            <span class="service-benefit">Balance</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Vinyasa Yoga">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Vinyasa Yoga</h3>
+                        <p class="service-description">A dynamic practice that links movement and breath in flowing
+                            sequences.</p>
+                        <div class="service-benefits">
+                            <span class="service-benefit">Cardio</span>
+                            <span class="service-benefit">Strength</span>
+                            <span class="service-benefit">Flow</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Ashtanga Yoga">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Ashtanga Yoga</h3>
+                        <p class="service-description">A rigorous style of yoga that follows a specific sequence of
+                            postures.</p>
+                        <div class="service-benefits">
+                            <span class="service-benefit">Discipline</span>
+                            <span class="service-benefit">Strength</span>
+                            <span class="service-benefit">Endurance</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.3s;">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Yin Yoga">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Yin Yoga</h3>
+                        <p class="service-description">A slow-paced style with postures held for longer periods to
+                            target deep tissues.</p>
+                        <div class="service-benefits">
+                            <span class="service-benefit">Flexibility</span>
+                            <span class="service-benefit">Relaxation</span>
+                            <span class="service-benefit">Meditation</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.4s;">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1593810450967-f9c42742e326?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Restorative Yoga">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Restorative Yoga</h3>
+                        <p class="service-description">A relaxing style using props to support the body in gentle,
+                            restful poses.</p>
+                        <div class="service-benefits">
+                            <span class="service-benefit">Healing</span>
+                            <span class="service-benefit">Relaxation</span>
+                            <span class="service-benefit">Recovery</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.5s;">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Prenatal Yoga">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Prenatal Yoga</h3>
+                        <p class="service-description">Specially designed for expectant mothers to support pregnancy and
+                            prepare for childbirth.</p>
+                        <div class="service-benefits">
+                            <span class="service-benefit">Pregnancy</span>
+                            <span class="service-benefit">Relaxation</span>
+                            <span class="service-benefit">Preparation</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Achievements</h2>
+                <p>Celebrating our milestones and successes</p>
+            </div>
+            <div class="achievements-carousel">
+                <div class="achievements-inner" id="achievements-inner">
+                    <div class="achievement-card">
+                        <div class="achievement-image">
+                            <img src="Media/img2.jpeg"
+                                alt="Yoga Award">
+                        </div>
+                        <div class="achievement-content">
+                            <div class="achievement-date">June 15, 2023</div>
+                            <h3 class="achievement-title">Best Yoga Center Award 2023</h3>
+                            <p class="achievement-description">We are honored to receive the "Best Yoga Center" award
+                                for our exceptional services and commitment to promoting wellness in our community. This
+                                recognition reflects our dedication to providing high-quality yoga instruction in a
+                                supportive environment.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-image">
+                            <img src="Media/img3.jpeg"
+                                alt="Community Outreach">
+                        </div>
+                        <div class="achievement-content">
+                            <div class="achievement-date">April 8, 2023</div>
+                            <h3 class="achievement-title">Community Wellness Initiative</h3>
+                            <p class="achievement-description">Successfully launched our community wellness program,
+                                providing free yoga classes to over 500 participants. This initiative has helped promote
+                                mental and physical health awareness throughout our local community.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-image">
+                            <img src="Media/img4.jpeg"
+                                alt="Yoga Certification">
+                        </div>
+                        <div class="achievement-content">
+                            <div class="achievement-date">January 22, 2023</div>
+                            <h3 class="achievement-title">Advanced Yoga Certification</h3>
+                            <p class="achievement-description">Our lead instructors have completed advanced yoga
+                                certification programs, enhancing our ability to offer specialized classes for different
+                                skill levels and health conditions.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-controls">
+                    <button class="achievement-control" id="achievement-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="achievement-control" id="achievement-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="achievement-indicators" id="achievement-indicators">
+                    <div class="achievement-indicator active"></div>
+                    <div class="achievement-indicator"></div>
+                    <div class="achievement-indicator"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Team</h2>
+                <p>Our certified yoga instructors are here to guide your journey</p>
+            </div>
+            <div class="team-members">
+                <div class="team-member animate-fadeInUp">
+                    <div class="team-image">
+                        <img src="Media/team-2.png"
+                            alt="Anya Sharma">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-content">
+                        <h3 class="team-name">Mohandhash</h3>
+                        <p class="team-role">Lead Instructor & Founder</p>
+                        <p class="team-bio">With over 15 years of experience, Anya specializes in Hatha and Vinyasa
+                            yoga. Her calming presence and deep knowledge create a transformative experience for
+                            students.</p>
+                    </div>
+                </div>
+                <div class="team-member animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="team-image">
+                        <img src="Media/team-1.png"
+                            alt="Rohan Patel">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-content">
+                        <h3 class="team-name">Mohandhash</h3>
+                        <p class="team-role">Ashtanga & Power Yoga Expert</p>
+                        <p class="team-bio">Rohan brings energy and precision to his classes. Certified in advanced
+                            Ashtanga, he challenges students to discover their strength and flexibility.</p>
+                    </div>
+                </div>
+                <!-- <div class="team-member animate-fadeInUp" style="animation-delay: 0.4s;">
+                    <div class="team-image">
+                        <img src=""
+                            alt="Maya Johnson">
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-content">
+                        <h3 class="team-name">Maya Johnson</h3>
+                        <p class="team-role">Yin & Restorative Yoga Specialist</p>
+                        <p class="team-bio">Maya focuses on the healing aspects of yoga. Her gentle approach and
+                            knowledge of anatomy help students release tension and find deep relaxation.</p>
+                    </div>
+                </div> -->
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Gallery</h2>
+                <p>Moments of peace, strength, and community</p>
+            </div>
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all">All</button>
+                <button class="gallery-filter" data-filter="classes">Classes</button>
+                <button class="gallery-filter" data-filter="workshops">Workshops</button>
+                <button class="gallery-filter" data-filter="events">Events</button>
+                <button class="gallery-filter" data-filter="meditation">Meditation</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="classes">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                        alt="Group Yoga Class" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4 class="gallery-title">Morning Flow Session</h4>
+                            <p class="gallery-category">Classes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="workshops">
+                    <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                        alt="Yoga Workshop" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4 class="gallery-title">Advanced Asana Workshop</h4>
+                            <p class="gallery-category">Workshops</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="meditation">
+                    <img src="https://images.unsplash.com/photo-1593810450967-f9c42742e326?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                        alt="Meditation Session" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4 class="gallery-title">Sunset Meditation</h4>
+                            <p class="gallery-category">Meditation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                        alt="Yoga Event" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4 class="gallery-title">Community Yoga Day</h4>
+                            <p class="gallery-category">Events</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="classes">
+                    <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                        alt="Private Yoga Session" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4 class="gallery-title">One-on-One Instruction</h4>
+                            <p class="gallery-category">Classes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="workshops">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                        alt="Breathing Workshop" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4 class="gallery-title">Pranayama Techniques</h4>
+                            <p class="gallery-category">Workshops</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="section-title">
+                <h2>Yoga Blog</h2>
+                <p>Insights, tips, and inspiration for your yoga journey</p>
+            </div>
+            <div class="blog-filters">
+                <button class="blog-filter active" data-filter="all">All</button>
+                <button class="blog-filter" data-filter="poses">Yoga Poses</button>
+                <button class="blog-filter" data-filter="meditation">Meditation</button>
+                <button class="blog-filter" data-filter="wellness">Wellness</button>
+                <button class="blog-filter" data-filter="beginners">Beginners</button>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-item animate-fadeInUp" data-category="beginners">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Yoga for Beginners">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Beginners</span>
+                        <h3 class="blog-title">5 Essential Yoga Poses for Beginners</h3>
+                        <p class="blog-excerpt">Start your yoga journey with these foundational poses that build
+                            strength and flexibility while establishing a solid practice foundation.</p>
+                        <div class="blog-meta">
+                            <span>June 10, 2023</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog-item animate-fadeInUp" data-category="meditation">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Meditation Benefits">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Meditation</span>
+                        <h3 class="blog-title">The Science Behind Meditation</h3>
+                        <p class="blog-excerpt">Discover how meditation changes your brain structure and improves mental health, focus, and emotional regulation.</p>
+                        <div class="blog-meta">
+                            <span>May 28, 2023</span>
+                            <span>8 min read</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog-item animate-fadeInUp" data-category="wellness">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1593810450967-f9c42742e326?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Breathing Techniques">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Wellness</span>
+                        <h3 class="blog-title">Pranayama: The Art of Breathing</h3>
+                        <p class="blog-excerpt">Learn powerful breathing techniques to reduce stress, increase energy, and improve overall wellbeing through ancient yogic practices.</p>
+                        <div class="blog-meta">
+                            <span>May 15, 2023</span>
+                            <span>6 min read</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog-item animate-fadeInUp" data-category="poses">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Advanced Yoga Poses">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Yoga Poses</span>
+                        <h3 class="blog-title">Mastering Advanced Asanas Safely</h3>
+                        <p class="blog-excerpt">A guide to progressing in your yoga practice with proper alignment and technique for challenging poses.</p>
+                        <div class="blog-meta">
+                            <span>April 22, 2023</span>
+                            <span>10 min read</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog-item animate-fadeInUp" data-category="wellness">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Yoga for Stress Relief">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Wellness</span>
+                        <h3 class="blog-title">Yoga for Stress Relief and Mental Clarity</h3>
+                        <p class="blog-excerpt">Discover specific yoga sequences and mindfulness practices to reduce anxiety and improve mental focus in daily life.</p>
+                        <div class="blog-meta">
+                            <span>April 10, 2023</span>
+                            <span>7 min read</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog-item animate-fadeInUp" data-category="beginners">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+                            alt="Yoga Equipment">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Beginners</span>
+                        <h3 class="blog-title">Essential Yoga Equipment for Your Practice</h3>
+                        <p class="blog-excerpt">A comprehensive guide to choosing the right yoga mat, props, and accessories to enhance your practice and prevent injuries.</p>
+                        <div class="blog-meta">
+                            <span>March 28, 2023</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="student-feedback" id="student-feedback">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Students Say</h2>
+                <p>Hear from our yoga community</p>
+            </div>
+            <div class="feedback-wrapper">
+                <div class="reviews-column">
+                    <div class="reviews-carousel-container">
+                        <div class="reviews-track" id="reviews-track">
+                            <!-- Slide 1 -->
+                            <div class="reviews-slide">
+                                <div class="review-item animate-fadeInUp">
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="review-text">This center receives praise for its knowledgeable, patient, and dedicated teacher, Sandhiya, who provides individual attention. Students report improved flexibility, reduced stress, and increased energy.</p>
+                                    <div class="reviewer-info">
+                                        <div class="reviewer-avatar">V</div>
+                                        <div class="reviewer-details">
+                                            <h4>Vignesh</h4>
+                                            <p>Yoga Practitioner, 2 years</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-item animate-fadeInUp" style="animation-delay: 0.2s;">
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <p class="review-text">Instructor Mohandhash is noted for her inspiring and positive energy. The center offers well-balanced classes that combine physical practice with mental relaxation for all ages.</p>
+                                    <div class="reviewer-info">
+                                        <div class="reviewer-avatar">A</div>
+                                        <div class="reviewer-details">
+                                            <h4>Arun </h4>
+                                            <p>Beginner Student, 6 months</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="reviews-slide">
+                                <div class="review-item">
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="review-text">The beautiful and peaceful space with positive vibrations is a highlight for reviewers, who describe the classes as uplifting. Experienced instructors teach a variety of sessions.</p>
+                                    <div class="reviewer-info">
+                                        <div class="reviewer-avatar">L</div>
+                                        <div class="reviewer-details">
+                                            <h4>Lokesh</h4>
+                                            <p>Corporate Professional</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-item">
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="review-text">I've tried several yoga studios, but Serenity Yoga stands out
+                                        for its authentic approach and caring instructors. The advanced classes
+                                        challenge me in all the right ways.</p>
+                                    <div class="reviewer-info">
+                                        <div class="reviewer-avatar">DR</div>
+                                        <div class="reviewer-details">
+                                            <h4>David Rodriguez</h4>
+                                            <p>Advanced Practitioner</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="reviews-slide">
+                                <div class="review-item">
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <p class="review-text">The prenatal yoga classes were exactly what I needed during
+                                        my pregnancy. The instructor was knowledgeable about modifications and created a
+                                        supportive environment.</p>
+                                    <div class="reviewer-info">
+                                        <div class="reviewer-avatar">AT</div>
+                                        <div class="reviewer-details">
+                                            <h4>Amanda Thompson</h4>
+                                            <p>Prenatal Student</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-item">
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="review-text">After my knee surgery, I was looking for gentle exercise
+                                        options. The restorative yoga classes have helped me regain mobility without
+                                        straining my joints. Highly recommended!</p>
+                                    <div class="reviewer-info">
+                                        <div class="reviewer-avatar">RK</div>
+                                        <div class="reviewer-details">
+                                            <h4>Robert Kim</h4>
+                                            <p>Recovery Student</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reviews-controls">
+                            <button class="review-nav-btn" id="review-prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="review-nav-btn" id="review-next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <div class="reviews-indicators" id="reviews-indicators">
+                            <div class="review-indicator active"></div>
+                            <div class="review-indicator"></div>
+                            <div class="review-indicator"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-column">
+                    <div class="testimonial-form-container">
+                        <h3 class="form-title">Share Your Experience</h3>
+                        <form class="feedback-form" id="feedback-form">
+                            <div class="form-group">
+                                <label for="reviewer-name">Your Name</label>
+                                <input type="text" id="reviewer-name" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reviewer-email">Your Email</label>
+                                <input type="email" id="reviewer-email" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reviewer-class">Yoga Class</label>
+                                <select id="reviewer-class" class="form-input" required>
+                                    <option value="">Select a class</option>
+                                    <option value="hatha">Hatha Yoga</option>
+                                    <option value="vinyasa">Vinyasa Flow</option>
+                                    <option value="ashtanga">Ashtanga Yoga</option>
+                                    <option value="yin">Yin Yoga</option>
+                                    <option value="restorative">Restorative Yoga</option>
+                                    <option value="prenatal">Prenatal Yoga</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Rating</label>
+                                <div class="rating-input" id="rating-stars">
+                                    <span class="rating-star" data-rating="1"><i class="far fa-star"></i></span>
+                                    <span class="rating-star" data-rating="2"><i class="far fa-star"></i></span>
+                                    <span class="rating-star" data-rating="3"><i class="far fa-star"></i></span>
+                                    <span class="rating-star" data-rating="4"><i class="far fa-star"></i></span>
+                                    <span class="rating-star" data-rating="5"><i class="far fa-star"></i></span>
+                                </div>
+                                <input type="hidden" id="user-rating" value="0">
+                            </div>
+                            <div class="form-group">
+                                <label for="review-text">Your Testimonial</label>
+                                <textarea id="review-text" class="form-input"
+                                    placeholder="Share your experience with our yoga center..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn submit-btn">Submit Testimonial</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch to start your yoga journey</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Our Location</h3>
+                                <p>Eshwaran Kovil Street, Manapparai</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone Number</h3>
+                                <p>9080244565</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email Address</h3>
+                                <p>thirumoolaryogacenter@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map">
+                        <!-- Embedded map would go here -->
+                        <div
+                            style="width: 100%; height: 100%; background-color: #eee; display: flex; align-items: center; justify-content: center;">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3921.6004073818626!2d78.42262147408535!3d10.610382262236453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baa6e498db44467%3A0xabf851d8d323a348!2sThirumoolar%20yogasana%20centre!5e0!3m2!1sen!2sin!4v1761729774268!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <!-- <i class="fas fa-spa"></i> -->
+                        Thirumoolar Yoga Center 
+                    </div>
+                    <p>Find your inner peace and transform your life through the practice of yoga. Join our community
+                        today!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <div class="footer-links">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Our Classes</a></li>
+                            <li><a href="#team">Instructors</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <div class="footer-newsletter">
+                        <h3>Newsletter</h3>
+                        <p>Subscribe to our newsletter for updates and yoga tips.</p>
+                        <form class="newsletter-form">
+                            <input type="email" class="newsletter-input" placeholder="Your email address">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Thirumoolar Yoga Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Popup Offer -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup">
+            <button class="popup-close" id="popupClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="popup-image">
+                <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                    alt="Special Offer">
+            </div>
+            <div class="popup-content">
+                <h2>Special Summer Offer!</h2>
+                <p>Get 20% off on all yoga classes this summer. Limited time offer!</p>
+                <a href="#contact" class="btn">Claim Offer</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>
